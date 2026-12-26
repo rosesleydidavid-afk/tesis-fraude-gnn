@@ -1,0 +1,9 @@
+
+# Datos de la tesis
+data/*
+!data/.gitkeep
+
+# Entorno virtual
+.venv/
+__pycache__/
+.ipynb_checkpoints/
